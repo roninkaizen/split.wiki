@@ -1,4 +1,4 @@
-A running parity instance started wtih full synchronised ethereum chain 
+A running parity instance started with full synchronised ethereum chain 
 can be also used by a never version of parity.
 
 Timeline
